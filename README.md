@@ -22,9 +22,7 @@ npm i @techspikes/fastify-mock-fallback
 
 ## Compatibility
 
-| Plugin version | Fastify version |
-| -------------- | --------------- |
-| `^1.0.x` | `^5.x` |
+This version requires Node.js 22.19.0 or later and Fastify `^5.12.9`.
 
 ## Supported Specification Versions
 

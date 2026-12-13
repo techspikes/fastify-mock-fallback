@@ -368,7 +368,7 @@ export const fastifyMockFallback = fp(async (app, options) => {
   app.log.info('finished registering mock routes')
 }, {
   name: 'fastify-mock-fallback',
-  fastify: '5.x',
+  fastify: '^5.12.9',
 })
 
 export default fastifyMockFallback

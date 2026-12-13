@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.0.3] - 2026-12-13
+
+### Security
+
+- Require Fastify `^5.12.9` to include upstream security fixes.
+- Update Swagger Parser to `^13.1.0` to use a patched JSON Schema Ref Parser.
+- Use patched versions of `glob` and `minimatch` for test coverage.
+
+### Changed
+
+- Require Node.js 22.19.0 or later.
+
 ## [1.0.2] - 2026-09-22
 
 ### Fixed
