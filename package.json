@@ -10,7 +10,7 @@
     "lint": "eslint",
     "lint:fix": "eslint --fix",
     "test": "npm run test:typescript && npm run test:unit",
-    "test:unit": "c8 --100 node --test test/*.test.js",
+    "test:unit": "c8 --100 --reporter=text --reporter=lcovonly node --test test/*.test.js",
     "test:typescript": "tstyche"
   },
   "dependencies": {

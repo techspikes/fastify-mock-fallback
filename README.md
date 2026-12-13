@@ -1,6 +1,8 @@
 # fastify-mock-fallback
 
+[![AI Generated | Codex](https://img.shields.io/badge/AI%20Generated-Codex-blue?style=flat)](https://shields.io/)
 [![Node.js CI](https://github.com/techspikes/fastify-mock-fallback/actions/workflows/ci.yml/badge.svg)](https://github.com/techspikes/fastify-mock-fallback/actions/workflows/ci.yml)
+[![Coverage](https://codecov.io/gh/techspikes/fastify-mock-fallback/branch/main/graph/badge.svg)](https://app.codecov.io/gh/techspikes/fastify-mock-fallback)
 [![neostandard javascript style](https://img.shields.io/badge/code_style-neostandard-brightgreen?style=flat)](https://github.com/neostandard/neostandard)
 [![npm version](https://img.shields.io/npm/v/%40techspikes/fastify-mock-fallback?style=flat)](https://www.npmjs.com/package/@techspikes/fastify-mock-fallback)
 
@@ -20,9 +22,14 @@ If you need a full-featured API mocking and testing platform, consider [Microcks
 npm i @techspikes/fastify-mock-fallback
 ```
 
-## Compatibility
+### Compatibility
 
-This version requires Node.js 22.19.0 or later and Fastify `^5.12.9`.
+| Plugin version | Fastify version | Node.js version |
+| -------------- | --------------- | --------------- |
+| `1.0.3`        | `^5.12.9`       | `>=22.19.0`     |
+
+If your application uses Fastify below 5.12.9 or Node.js below 22.19.0,
+upgrade before installing this release.
 
 ## Supported Specification Versions
 
